@@ -1,0 +1,23 @@
+   89  date
+   90  cal
+   91  cal 2020
+   92  cal mar 2005
+   93  lscpu
+   94  uptime
+   95  pwd
+   96  ls
+   97  passwd
+   98  hostname
+   99  free
+  100  free -h
+  101  free --human
+  102  df
+  103  df -h
+  104  echo hey
+  105  history
+  106  pwd
+  107  uname
+  108  uname -v
+  109  uname -r
+  110  uname -a
+  111  cat /etc/os-release
